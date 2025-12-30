@@ -8,21 +8,6 @@ A professional-grade Streamlit dashboard for flood risk prediction and visualiza
 
 ---
 
-## Table of Contents
-
-- [Overview](#-overview)
-- [Features](#-features)
-- [Architecture](#-architecture)
-- [Installation](#-installation)
-- [Running the Application](#-running-the-application)
-- [Google Colab Setup](#-google-colab-setup)
-- [Usage Guide](#-usage-guide)
-- [Model Information](#-model-information)
-- [Limitations](#-limitations)
-- [Future Enhancements](#-future-enhancements)
-
----
-
 ## Overview
 
 This flood early warning system uses a trained machine learning model to predict flood risk in Bihar based on weather parameters. The system provides:
