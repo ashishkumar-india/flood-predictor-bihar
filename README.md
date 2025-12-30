@@ -339,7 +339,7 @@ For technical issues with this application, please contact your IT administrator
 
 ## 📄 License
 
-This project is developed for educational and research purposes. For production deployment in government systems, appropriate approvals and security audits are required.
+This project is developed for educational and research purposes.
 
 ---
 
