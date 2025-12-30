@@ -41,7 +41,20 @@ This flood early warning system uses a trained machine learning model to predict
 
 ---
 
-##  Features
+## 📸 Screenshots
+
+### Risk Assessment Dashboard
+![Risk Assessment](screenshots/risk_assessment.png)
+
+### Analytics & Feature Importance
+![Analytics](screenshots/analytics.png)
+
+### District-wise Flood Risk Map
+![District Map](screenshots/district_map.png)
+
+---
+
+## Features
 
 ### 1. Risk Assessment
 - **Gauge Chart**: Visual representation of flood risk probability (0-100%)
